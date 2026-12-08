@@ -1,0 +1,20 @@
+{
+  "name": "agent-oefening-dagjeuit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/chat.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@ai-sdk/openai": "4.0.102",
+    "ai": "7.0.153",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "tsx": "4.20.6",
+    "typescript": "5.9.3"
+  }
+}
